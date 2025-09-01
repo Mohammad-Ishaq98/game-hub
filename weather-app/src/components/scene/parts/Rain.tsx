@@ -4,7 +4,7 @@ import { useFrame } from "@react-three/fiber";
 
 const COUNT = 800;
 
-export default function Rain() {
+ const Rain = () => {
   const pointsRef = useRef<Points>(null!);
   const geom = useMemo(() => {
     const g = new BufferGeometry();
@@ -33,3 +33,5 @@ export default function Rain() {
     </points>
   );
 }
+
+export default Rain
